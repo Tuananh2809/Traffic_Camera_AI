@@ -1,0 +1,28 @@
+
+# enviroment and dependencies
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Data
+data/
+!data/.gitkeep
+
+# Model Weights
+models/
+*.pt
+*.onnx
+*.weights
+runs/
+
+# IDE and  OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks Checkpoints
+.ipynb_checkpoints/
